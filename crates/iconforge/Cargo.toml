@@ -1,0 +1,17 @@
+[package]
+name = "iconforge"
+description = "Turn any logo into a macOS Big Sur style app icon, automatically."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+keywords = ["icon", "macos", "image", "design", "ico"]
+categories = ["multimedia::images", "graphics"]
+
+[dependencies]
+image.workspace = true
+tiny-skia.workspace = true
+
+[lints]
+workspace = true

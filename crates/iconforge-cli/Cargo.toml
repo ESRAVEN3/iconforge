@@ -1,0 +1,29 @@
+[package]
+name = "iconforge-cli"
+description = "Command line tool: turn logos, images and Windows apps into macOS style icons."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "iconforge"
+path = "src/main.rs"
+
+[dependencies]
+iconforge = { path = "../iconforge" }
+image.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_System_Com",
+    "Win32_UI_Shell",
+] }
+
+[lints]
+workspace = true
